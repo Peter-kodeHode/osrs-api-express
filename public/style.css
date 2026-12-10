@@ -101,21 +101,22 @@ body {
   box-shadow: var(--osrs-black) 2px 2px 2px 2px;
   background-color: var(--osrs-black);
   border: var(--osrs-border) 2px solid;
-  color: lightgrey;
+  color: var(--osrs-border);
 }
 
 .nav-login input:focus {
   outline: none;
-  border: var(--osrs-yellow) 2px solid;
-  color: var(--osrs-yellow);
+  border: var(--osrs-gold) 2px solid;
+  color: lightgrey;
 }
 
 .login-button,
 .register-button {
-  width: 100px;
-  padding: 0.2em 1em;
+  width: 80px;
+  height: 30px;
+  padding: 0.1em 0.1em;
   cursor: pointer;
-  font-family: "osrs-normal", sans-serif;
+  font-family: "osrs-small", sans-serif;
   font-size: 1em;
   background-color: var(--osrs-gold);
   color: var(--osrs-black);
@@ -169,7 +170,7 @@ h1 {
   box-shadow: var(--osrs-black) 2px 2px 2px 2px;
   background-color: var(--osrs-black);
   border: var(--osrs-border) 2px solid;
-  color: lightgrey;
+  color: var(--osrs-border);
   font-family: "osrs-small", sans-serif;
   font-size: 2em;
   width: 65vw;
@@ -177,14 +178,14 @@ h1 {
 }
 .player-name-input:focus {
   outline: none;
-  border: var(--osrs-yellow) 2px solid;
-  color: var(--osrs-yellow);
+  border: var(--osrs-gold) 2px solid;
+  color: lightgrey;
 }
 
 .search-button {
   margin: 1em;
   padding: 0.5em;
-  min-width: 25vw;
+  min-width: 15vw;
   cursor: pointer;
   font-family: "osrs-normal", sans-serif;
   font-size: 1.5em;
@@ -369,13 +370,18 @@ h3 {
     align-items: center;
     justify-content: center;
   }
+
+  .nav-login button {
+    margin: 0.25em 0 0.25em 1em;
+  }
   .nav-login input {
-    padding: 0.3em;
+    padding: 0.2em;
     margin: 0.2em;
+    width: 140px;
   }
   .login-button,
   .register-button {
-    margin-top: 0.3em;
+    margin: 0;
     padding: 0;
   }
 }

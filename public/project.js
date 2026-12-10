@@ -148,7 +148,7 @@ function fetchTempleData(playerName) {
       templeContainer.appendChild(timeperiodElement);
 
       const filteredGains = Object.entries(templeData).filter(([key]) =>
-        SKILL_NAMES.includes(key)
+        SKILL_NAMES.includes(key),
       );
 
       filteredGains.forEach(([skill, xp]) => {
@@ -177,7 +177,7 @@ function showResults(show) {
   const highscoreContainer = document.querySelector(".highscore-container");
   const templeContainer = document.querySelector(".temple-container");
   const searchAgainContainer = document.querySelector(
-    ".search-again-container"
+    ".search-again-container",
   );
   const searchAgainButton = document.querySelector(".search-again-button");
   const catFactContainer = document.querySelector(".catfact-container");
@@ -232,7 +232,7 @@ function handleSearch() {
 
   if (!/^[a-zA-Z0-9\s_-]+$/.test(playerName)) {
     showError(
-      "Player names can only contain letters, numbers, spaces, underscores, and hyphens"
+      "Player names can only contain letters, numbers, spaces, underscores, and hyphens",
     );
     return;
   }
