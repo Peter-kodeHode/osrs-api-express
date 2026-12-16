@@ -230,7 +230,7 @@ h1 {
 }
 
 h3 {
-  padding: 0.5em;
+  padding: 1em;
   margin: 0.5em 0;
   color: var(--osrs-gold);
   font-weight: bold;
@@ -247,8 +247,8 @@ h3 {
 .hiscore-text,
 .temple-text,
 .timeperiod-text {
-  padding: 0.5em;
-  font-size: 1em;
+  padding: 1em;
+  font-size: 1.2em;
   color: var(--osrs-yellow);
   text-shadow: var(--osrs-black) 2px 2px 2px;
   margin: 0.5em;
@@ -259,6 +259,7 @@ h3 {
   min-width: 25vw;
   max-width: 25vw;
   box-shadow: var(--osrs-black) 2px 2px 2px 2px;
+  min-height: 75px;
 }
 
 .search-again-container {

@@ -61,9 +61,9 @@ app.get("/templeosrs", async (req, res) => {
     //   playerName
     // )}&categories=all&includenames=1`;
 
-    const templeUrl = `https://templeosrs.com/api/player_gains.php?player=${encodeURIComponent(
-      playerName
-    )}&time=month`;
+    // const templeUrl = `https://templeosrs.com/api/player_gains.php?player=${encodeURIComponent(
+    //   playerName
+    // )}&time=month`;
     //Sailing does not work on monthly gains for now. Weekly works.
     //Add sailing xp from official highscore as a temporary fix
 
